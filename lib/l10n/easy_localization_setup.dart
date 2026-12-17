@@ -23,7 +23,7 @@ class EasyLocalizationSetup {
       path: 'assets/translations',
       fallbackLocale: AppLocales.fallbackLocale,
       startLocale: AppLocales.defaultLocale,
-      saveLocale: false, // Let Riverpod manage locale state
+      saveLocale: true, // Remember the language picked in Settings
       child: child,
     );
   }
