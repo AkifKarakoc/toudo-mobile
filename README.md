@@ -8,6 +8,12 @@ Flutter mobile client for **TouDo**, an AI-powered city exploration and gamified
 
 ---
 
+## Demo
+
+<p align="center"><img src="./docs/demo.gif" width="300" alt="TouDo demo: home, nearby places with distances, place detail, a walking route and a quest" /></p>
+
+Home → nearby places sorted by distance (PostGIS) → place detail → a curated walking route → an active quest. Recorded on an Android emulator against a local [toudo-backend](https://github.com/AkifKarakoc/toudo-backend) with its demo data; the AI chat and photo landmark recognition are not shown here.
+
 ## Screenshots
 
 <table>
