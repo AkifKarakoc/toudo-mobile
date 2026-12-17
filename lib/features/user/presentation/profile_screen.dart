@@ -194,7 +194,7 @@ class ProfileScreen extends ConsumerWidget {
                 ),
                 const SizedBox(height: AppSpacing.xs),
                 Text(
-                  'profile.xp_label'.tr(args: [user.expPoints.toString()]),
+                  'profile.xp_label'.tr(namedArgs: {'xp': user.expPoints.toString()}),
                   style: AppTypography.bodySmall.copyWith(
                     color: colorScheme.onSurfaceVariant,
                   ),

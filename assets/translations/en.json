@@ -140,7 +140,8 @@
     "todos": "To-Do",
     "logout": "Sign Out",
     "level": "Level {level}",
-    "xp_label": "XP: {xp}"
+    "xp_label": "XP: {xp}",
+    "logout_confirm": "Are you sure you want to log out?"
   },
   "profile_edit": {
     "title": "Edit Profile",
@@ -152,7 +153,9 @@
     "birth_date_hint": "Select your birth date",
     "preferred_language": "Preferred Language",
     "save": "Save",
-    "upload_photo": "Upload Photo"
+    "upload_photo": "Upload Photo",
+    "photo_upload_error": "An error occurred while uploading the photo",
+    "photo_uploaded": "Photo uploaded successfully"
   },
   "favorites": {
     "title": "My Favorites",
@@ -195,7 +198,9 @@
     "reviews_empty_title": "No reviews yet",
     "reviews_empty_description": "Reviews will be added in Sprint 3.",
     "photos_empty_title": "No photos",
-    "photos_empty_description": "No photos are available for this place yet."
+    "photos_empty_description": "No photos are available for this place yet.",
+    "share": "Share",
+    "description": "Description"
   },
   "places": {
     "categories": {
@@ -271,7 +276,8 @@
     "map_title": "Route Map",
     "map_no_locations": "No location information available for this route",
     "stop_order": "Stop",
-    "my_routes": "My Routes"
+    "my_routes": "My Routes",
+    "progress": "Progress"
   },
   "user_routes": {
     "title": "My Routes",
@@ -282,7 +288,8 @@
     "route_accepted": "Accepted",
     "view_map": "View Map",
     "total_stops": "Total Stops",
-    "estimated_time": "Estimated Time"
+    "estimated_time": "Estimated Time",
+    "no_completed_routes": "No completed routes yet"
   },
   "badges": {
     "gallery_title": "Badges",
@@ -314,7 +321,13 @@
     "requires_photo": "Photo Required",
     "not_completed": "Not Completed",
     "my_quests": "My Quests",
-    "verify_step": "Verify"
+    "verify_step": "Verify",
+    "map_no_locations": "This quest has no location information",
+    "map_title": "Quest Map",
+    "progress_subtitle": "{completed} / {total} steps completed",
+    "progress_title": "Progress",
+    "step": "Step",
+    "view_map": "View on Map"
   },
   "user_quests": {
     "title": "My Quests",
@@ -322,7 +335,8 @@
     "completed": "Completed",
     "progress": "Progress",
     "no_quests": "You haven't started any quests yet",
-    "start_quest": "Start Quest"
+    "start_quest": "Start Quest",
+    "no_completed_quests": "No completed quests yet"
   },
   "chat": {
     "title": "Chat",
@@ -331,7 +345,19 @@
     "typing": "Typing...",
     "delete_session": "Delete Chat",
     "delete_confirm": "Delete this chat?",
-    "send_error": "Message could not be sent"
+    "send_error": "Message could not be sent",
+    "deleted": "Chat deleted",
+    "empty_description": "Start a new chat to talk with your AI city guide",
+    "empty_title": "No chats yet",
+    "language_de": "Deutsch Chat",
+    "language_en": "English Chat",
+    "language_tr": "Türkçe Sohbet",
+    "new_session": "New Chat",
+    "sessions_title": "Chats",
+    "start_chat": "Start Chat",
+    "time_ago": "{time} ago",
+    "today": "Today",
+    "yesterday": "Yesterday"
   },
   "quest_verify": {
     "title": "Verify Step",
@@ -377,7 +403,9 @@
     "place_link": "Go to place",
     "error_add": "Could not add to-do",
     "error_update": "Could not update to-do",
-    "error_delete": "Could not delete to-do"
+    "error_delete": "Could not delete to-do",
+    "swipe_complete": "Complete",
+    "swipe_delete": "Delete"
   },
   "notifications": {
     "title": "Notifications",

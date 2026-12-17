@@ -140,7 +140,8 @@
     "todos": "Aufgaben",
     "logout": "Abmelden",
     "level": "Stufe {level}",
-    "xp_label": "XP: {xp}"
+    "xp_label": "XP: {xp}",
+    "logout_confirm": "Möchtest du dich wirklich abmelden?"
   },
   "profile_edit": {
     "title": "Profil bearbeiten",
@@ -152,7 +153,9 @@
     "birth_date_hint": "Wählen Sie Ihr Geburtsdatum",
     "preferred_language": "Bevorzugte Sprache",
     "save": "Speichern",
-    "upload_photo": "Foto hochladen"
+    "upload_photo": "Foto hochladen",
+    "photo_upload_error": "Beim Hochladen des Fotos ist ein Fehler aufgetreten",
+    "photo_uploaded": "Foto erfolgreich hochgeladen"
   },
   "favorites": {
     "title": "Meine Favoriten",
@@ -255,7 +258,9 @@
     "reviews_empty_title": "Noch keine Bewertungen",
     "reviews_empty_description": "Bewertungen werden in Sprint 3 hinzugefügt.",
     "photos_empty_title": "Keine Fotos",
-    "photos_empty_description": "Für diesen Ort sind noch keine Fotos verfügbar."
+    "photos_empty_description": "Für diesen Ort sind noch keine Fotos verfügbar.",
+    "share": "Teilen",
+    "description": "Beschreibung"
   },
   "routes": {
     "list_title": "Routen",
@@ -271,7 +276,8 @@
     "map_title": "Routenkarte",
     "map_no_locations": "Für diese Route sind keine Standortinformationen verfügbar",
     "stop_order": "Stopp",
-    "my_routes": "Meine Routen"
+    "my_routes": "Meine Routen",
+    "progress": "Fortschritt"
   },
   "user_routes": {
     "title": "Meine Routen",
@@ -282,7 +288,8 @@
     "route_accepted": "Akzeptiert",
     "view_map": "Karte anzeigen",
     "total_stops": "Gesamtstopps",
-    "estimated_time": "Geschätzte Zeit"
+    "estimated_time": "Geschätzte Zeit",
+    "no_completed_routes": "Noch keine abgeschlossenen Routen"
   },
   "badges": {
     "gallery_title": "Abzeichen",
@@ -314,7 +321,13 @@
     "requires_photo": "Foto erforderlich",
     "not_completed": "Nicht abgeschlossen",
     "my_quests": "Meine Quests",
-    "verify_step": "Verifizieren"
+    "verify_step": "Verifizieren",
+    "map_no_locations": "Diese Quest hat keine Standortinformationen",
+    "map_title": "Quest-Karte",
+    "progress_subtitle": "{completed} / {total} Schritte abgeschlossen",
+    "progress_title": "Fortschritt",
+    "step": "Schritt",
+    "view_map": "Auf der Karte ansehen"
   },
   "user_quests": {
     "title": "Meine Quests",
@@ -322,7 +335,8 @@
     "completed": "Abgeschlossen",
     "progress": "Fortschritt",
     "no_quests": "Sie haben noch keine Quests gestartet",
-    "start_quest": "Quest starten"
+    "start_quest": "Quest starten",
+    "no_completed_quests": "Noch keine abgeschlossenen Quests"
   },
   "chat": {
     "title": "Chat",
@@ -331,7 +345,19 @@
     "typing": "Schreibt...",
     "delete_session": "Chat löschen",
     "delete_confirm": "Diesen Chat löschen?",
-    "send_error": "Nachricht konnte nicht gesendet werden"
+    "send_error": "Nachricht konnte nicht gesendet werden",
+    "deleted": "Chat gelöscht",
+    "empty_description": "Starte einen neuen Chat, um mit deinem KI-Stadtführer zu sprechen",
+    "empty_title": "Noch keine Chats",
+    "language_de": "Deutsch Chat",
+    "language_en": "English Chat",
+    "language_tr": "Türkçe Sohbet",
+    "new_session": "Neuer Chat",
+    "sessions_title": "Chats",
+    "start_chat": "Chat starten",
+    "time_ago": "vor {time}",
+    "today": "Heute",
+    "yesterday": "Gestern"
   },
   "quest_verify": {
     "title": "Schritt verifizieren",
@@ -377,7 +403,9 @@
     "place_link": "Zum Ort",
     "error_add": "Aufgabe konnte nicht hinzugefügt werden",
     "error_update": "Aufgabe konnte nicht aktualisiert werden",
-    "error_delete": "Aufgabe konnte nicht gelöscht werden"
+    "error_delete": "Aufgabe konnte nicht gelöscht werden",
+    "swipe_complete": "Erledigen",
+    "swipe_delete": "Löschen"
   },
   "notifications": {
     "title": "Benachrichtigungen",
